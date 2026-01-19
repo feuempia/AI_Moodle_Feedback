@@ -1,0 +1,15 @@
+<?php
+
+/**
+ * This file contains the version information for the smartfeedback feedback plugin
+ *
+ * @package   assignfeedback_smartfeedback
+ * @copyright 2025, FEUEM PIA <feuem.pia@gmail.com>
+ * @license   http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
+ */
+
+defined('MOODLE_INTERNAL') || die();
+
+$plugin->version   = 2025041401;
+$plugin->requires  = 2024042200;
+$plugin->component = 'assignfeedback_smartfeedback';
